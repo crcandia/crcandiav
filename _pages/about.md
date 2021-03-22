@@ -30,9 +30,9 @@ Recent Manuscripts
 
 <ul>
   
-  <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.16.010137" target="_blank"> Social networks and academic performance in physics: Undergraduate cooperation enhances ill-structured problem elaboration and inhibits well-structured problem solving</a>. <br> Javier Pulgar, <strong>Cristian Candia</strong>, and Paul Leonardi. <br> Published in Physical Review Physics Education Research <strong></strong> 2020.
-  
+  <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.16.010137" target="_blank"> Social networks and academic performance in physics: Undergraduate cooperation enhances ill-structured problem elaboration and inhibits well-structured problem solving</a>. <br> Javier Pulgar, <strong>Cristian Candia</strong>, and Paul Leonardi. <br> <strong> Published in Physical Review Physics Education Research </strong> 2020.
   </li>
+  <br>
 
 
 <li><a href="https://arxiv.org/abs/1909.11713" target="_blank"> Strategic reciprocity improves academic performance in public elementary school children</a>. <br> <strong>Cristian Candia</strong>, Victor Landaeta-Torres, César A. Hidalgo, and Carlos Rodriguez-Sickert. <br> Under Review <strong></strong> 2021.
