@@ -27,14 +27,21 @@ My background is physics (B.Sc., Eng., and M.Sc.) and Social Complexity Science 
 Recent Manuscripts
 ===================
 
+
 <ul>
-<li><a href="https://arxiv.org/abs/1909.11713" target="_blank"> Strategic reciprocity improves academic performance in public elementary school children</a>. <br> <strong>Cristian Candia</strong>, Victor Landaeta-Torres, César A. Hidalgo, and Carlos Rodriguez-Sickert. <br> Under Review in <strong>Nature Communications</strong> 2020.
+  
+  <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.16.010137" target="_blank"> Social networks and academic performance in physics: Undergraduate cooperation enhances ill-structured problem elaboration and inhibits well-structured problem solving</a>. <br> Javier Pulgar, <strong>Cristian Candia</strong>, and Paul Leonardi. <br> Published in Physical Review Physics Education Research <strong></strong> 2020.
+  
+  </li>
+
+
+<li><a href="https://arxiv.org/abs/1909.11713" target="_blank"> Strategic reciprocity improves academic performance in public elementary school children</a>. <br> <strong>Cristian Candia</strong>, Victor Landaeta-Torres, César A. Hidalgo, and Carlos Rodriguez-Sickert. <br> Under Review <strong></strong> 2021.
   
    <ul> 
       <li> Resources & Media: <a href="https://www.youtube.com/watch?v=jiFa58-Lugk" target="_blank"> Video</a> |
       <a href="http://www.juecoo.udd.cl/wp/" target="_blank"> Prototype </a>  |
          <a href="https://arxiv.org/abs/1909.11713" target="_blank"> ArXiv</a> |
-        <a href="https://nature-research-under-consideration.nature.com/users/37265-nature-communications/posts/55218-strategic-reciprocity-improves-academic-performance-in-public-elementary-school-children/" target="_blank"> Nature Communications</a>
+<!--         <a href="https://nature-research-under-consideration.nature.com/users/37265-nature-communications/posts/55218-strategic-reciprocity-improves-academic-performance-in-public-elementary-school-children/" target="_blank"> Nature Communications</a> -->
        </li>
    </ul>
   
