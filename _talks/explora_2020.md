@@ -8,6 +8,7 @@ date: 2020-10-21
 location: "Coquimbo, Chile"
 ---
 
-<iframe width="500" height="300" src="https://www.youtube.com/watch?v=MM0gieMb3sY&ab_channel=ExploraCoquimbo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+<iframe width="500" height="300" src="https://www.youtube.com/embed/MM0gieMb3sY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
  
