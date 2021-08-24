@@ -13,4 +13,4 @@ location: "Boston, MA"
 
 Cultural products have a life of their own: academic papers get cited and songs get downloaded. While scholars have studied these patterns, we know little about how to model the decay of attention. In this study Candia and colleagues model the attention received by cultural products, including scientific papers, patents, songs, movies, and biographies, and show that all these decay following a universal bi-exponential function, which may be due to the differing functions of communicative and cultural collective memory [1].
 
-[1]Candia, C., Jara-Figueroa, C., Rodriguez-Sickert, C., Barabási, A.-L. & Hidalgo, C. A. Nat. Hum. Behav. https://www.nature.com/articles/s41562-018-0474-5 (2018).
+[1]Candia, C., Jara-Figueroa, C., Rodriguez-Sickert, C., Barabási, A.-L. & Hidalgo, C. A. Nat. Hum. Behav. <a href=" https://www.nature.com/articles/s41562-018-0474-5" target="_blank"> (2018).
