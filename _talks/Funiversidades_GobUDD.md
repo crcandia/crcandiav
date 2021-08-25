@@ -4,7 +4,7 @@ collection: talks
 type: "Presentation"
 permalink: /talks/2021GobUDD
 venue: "Government School, Universida del Desarrollo"
-date: 2021-06-22
+date: 2021-06-07
 location: "Las Condes, Chile"
 ---
 
