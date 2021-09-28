@@ -82,10 +82,7 @@ Recent Manuscripts
    <a href="https://www.vozpopuli.com/altavoz/next/tarda-olvidar-Holocausto_0_1327968057.html" target="_blank"> Vozpopuli</a> 
    
       </li>
- </ul>
-
-     <br>
-    
+ </ul> <br>    
 <div class="scite-badge"
      data-doi="10.1038/s41562-018-0474-5"
      data-layout="horizontal"
@@ -107,10 +104,7 @@ Recent Manuscripts
  <a href="https://dccs.udd.cl/2019/08/28/cics-udd-se-adjudica-fondef-para-desarrollar-plataforma-que-permita-una-mejor-decision-en-la-educacion-superior/" target="_blank">Prensa institucional (ESP)</a> 
      
    </li>
-   </ul>
-  
-  <br>
-    
+   </ul><br>  
 <div class="scite-badge"
      data-doi="10.1140/epjds/s13688-019-0218-4"
      data-layout="horizontal"
@@ -133,10 +127,7 @@ Recent Manuscripts
    <li> Resources & Media: <a href="https://www.routledge.com/Legal-Perspectives-on-Bridging-Science-and-Policy/Tignino-Stephan-Martin-Nagle-McIntyre/p/book/9780367406851" target="_blank"> Book Chapter</a> 
      
    </li>
-   </ul>
-   
-       <br>
-    
+   </ul> <br> 
 <div class="scite-badge"
      data-doi="10.1080/02508060.2019.1599774"
      data-layout="horizontal"
