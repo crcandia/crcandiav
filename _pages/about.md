@@ -36,8 +36,11 @@ Recent Manuscripts
 
 <ul>
   
-  <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.16.010137" target="_blank"> Social networks and academic performance in physics: Undergraduate cooperation enhances ill-structured problem elaboration and inhibits well-structured problem solving</a>. <br> Javier Pulgar, <strong>Cristian Candia</strong>, and Paul Leonardi. <br> <strong> Published in Physical Review Physics Education Research </strong> 2020. <br>
+  <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.16.010137" target="_blank"> Social networks and academic performance in physics: Undergraduate cooperation enhances ill-structured problem elaboration and inhibits well-structured problem solving</a>. <br> Javier Pulgar, <strong>Cristian Candia</strong>, and Paul Leonardi. <br> <strong> Published in Physical Review Physics Education Research </strong> 2020.
     
+    <ul> 
+   <li>
+     <br>
 <div class="scite-badge"
      data-doi="10.1103/PhysRevPhysEducRes.16.010137"
      data-layout="horizontal"
@@ -47,6 +50,10 @@ Recent Manuscripts
 </div>
 <script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
 </script>
+   </li>
+   </ul> 
+    
+    
     
     
   </li>
@@ -68,6 +75,9 @@ Recent Manuscripts
   <br>
 
   
+  
+  
+  
 <li> <a href="https://www.nature.com/articles/s41562-018-0474-5" target="_blank">  The universal decay of collective memory and attention</a>. <br> <strong> Cristian Candia</strong>, C. Jara-Figueroa, Carlos Rodriguez-Sickert, Albert-László Barabási, and César Hidalgo. <br> Published in <strong> Nature Human Behaviour</strong> 2019.  
 
  <ul> <li> Resources & Media: <a href="https://go.nature.com/2Eoi0Rg" target="_blank"> Video</a> |
@@ -80,9 +90,7 @@ Recent Manuscripts
    <a href="https://www.elespectador.com/noticias/ciencia/matematicos-midieron-el-declive-de-la-memoria-colectiva-articulo-828519" target="_blank"> El Espectador</a> |  
    <a href="https://www.nkj.ru/news/35104/" target="_blank"> NKJ</a> |
    <a href="https://www.vozpopuli.com/altavoz/next/tarda-olvidar-Holocausto_0_1327968057.html" target="_blank"> Vozpopuli</a> 
-   
-      </li>
- </ul> <br>    
+   <br>    
 <div class="scite-badge"
      data-doi="10.1038/s41562-018-0474-5"
      data-layout="horizontal"
@@ -93,6 +101,9 @@ Recent Manuscripts
 <script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
 </script>
   
+   
+      </li>
+ </ul> 
 </li>
 
   <br>
@@ -102,9 +113,7 @@ Recent Manuscripts
   <ul> 
    <li> Resources & Media:  <a href="https://www.emol.com/noticias/Nacional/2020/02/24/977398/Radiografia-a-las-postulaciones-universitarias.html" target="_blank">emol (ESP)</a> | <a href="https://complejidadsocial.udd.cl/2019/news/cics-udd-is-awarded-a-fondef-to-develop-a-platform-that-allows-a-better-decision-in-higher-education/" target="_blank">Institutional news (ENG)</a> | 
  <a href="https://dccs.udd.cl/2019/08/28/cics-udd-se-adjudica-fondef-para-desarrollar-plataforma-que-permita-una-mejor-decision-en-la-educacion-superior/" target="_blank">Prensa institucional (ESP)</a> 
-     
-   </li>
-   </ul><br>  
+     <br>  
 <div class="scite-badge"
      data-doi="10.1140/epjds/s13688-019-0218-4"
      data-layout="horizontal"
@@ -114,6 +123,9 @@ Recent Manuscripts
 </div>
 <script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
 </script>
+     
+   </li>
+   </ul>
   
 </li>
 
@@ -125,9 +137,7 @@ Recent Manuscripts
   
  <ul> 
    <li> Resources & Media: <a href="https://www.routledge.com/Legal-Perspectives-on-Bridging-Science-and-Policy/Tignino-Stephan-Martin-Nagle-McIntyre/p/book/9780367406851" target="_blank"> Book Chapter</a> 
-     
-   </li>
-   </ul> <br> 
+     <br> 
 <div class="scite-badge"
      data-doi="10.1080/02508060.2019.1599774"
      data-layout="horizontal"
@@ -137,6 +147,8 @@ Recent Manuscripts
 </div>
 <script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
 </script>
+   </li>
+   </ul> 
      
   
 </li>
