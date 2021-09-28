@@ -39,8 +39,7 @@ Recent Manuscripts
   <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.16.010137" target="_blank"> Social networks and academic performance in physics: Undergraduate cooperation enhances ill-structured problem elaboration and inhibits well-structured problem solving</a>. <br> Javier Pulgar, <strong>Cristian Candia</strong>, and Paul Leonardi. <br> <strong> Published in Physical Review Physics Education Research </strong> 2020.
     
     <ul> 
-   <li>
-     <br>
+   <li> Resources & Media:
 <div class="scite-badge"
      data-doi="10.1103/PhysRevPhysEducRes.16.010137"
      data-layout="horizontal"
@@ -81,25 +80,25 @@ Recent Manuscripts
 <li> <a href="https://www.nature.com/articles/s41562-018-0474-5" target="_blank">  The universal decay of collective memory and attention</a>. <br> <strong> Cristian Candia</strong>, C. Jara-Figueroa, Carlos Rodriguez-Sickert, Albert-László Barabási, and César Hidalgo. <br> Published in <strong> Nature Human Behaviour</strong> 2019.  
 
  <ul> <li> Resources & Media: <a href="https://go.nature.com/2Eoi0Rg" target="_blank"> Video</a> |
-  <a href="https://www.nature.com/articles/d41586-018-07719-w" target="_blank"> Nature editorial</a> |
-  <a href="https://elpais.com/elpais/2018/12/28/ciencia/1545998838_350060.html" target="_blank"> El País</a> |             
-  <a href="https://www.emol.com/noticias/Tecnologia/2018/12/12/930483/Fisico-chileno-utiliza-conocido-poema-de-Pablo-Neruda-para-explicar-como-decae-la-memoria-colectiva.html" target="_blank"> emol</a> |  
-   <a href="https://www.scientificamerican.com/article/a-math-function-describes-how-whole-societies-remember-and-forget/" target="_blank"> Scientific American</a> |    
-   <a href="https://www.popsci.com/how-collective-memories-decay/?dom=rss-default&src=syn" target="_blank"> Popular Science</a> |    
-   <a href="https://www.cooperativa.cl/noticias/sociedad/ciencia/cientificos-chilenos-demostraron-como-nuestras-canciones-y-personajes-favoritos-dejan-de-serlo/2018-12-11/123529.html" target="_blank"> Cooperativa</a> |  
-   <a href="https://www.elespectador.com/noticias/ciencia/matematicos-midieron-el-declive-de-la-memoria-colectiva-articulo-828519" target="_blank"> El Espectador</a> |  
-   <a href="https://www.nkj.ru/news/35104/" target="_blank"> NKJ</a> |
-   <a href="https://www.vozpopuli.com/altavoz/next/tarda-olvidar-Holocausto_0_1327968057.html" target="_blank"> Vozpopuli</a> 
-   <br>    
-<div class="scite-badge"
-     data-doi="10.1038/s41562-018-0474-5"
-     data-layout="horizontal"
-     data-show-zero="true"
-     data-small="false"
-     data-show-labels="true">
-</div>
-<script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
-</script>
+            <a href="https://www.nature.com/articles/d41586-018-07719-w" target="_blank"> Nature editorial</a> |
+            <a href="https://elpais.com/elpais/2018/12/28/ciencia/1545998838_350060.html" target="_blank"> El País</a> |             
+            <a href="https://www.emol.com/noticias/Tecnologia/2018/12/12/930483/Fisico-chileno-utiliza-conocido-poema-de-Pablo-Neruda-para-explicar-como-decae-la-memoria-colectiva.html" target="_blank"> emol</a> |  
+             <a href="https://www.scientificamerican.com/article/a-math-function-describes-how-whole-societies-remember-and-forget/" target="_blank"> Scientific American</a> |    
+             <a href="https://www.popsci.com/how-collective-memories-decay/?dom=rss-default&src=syn" target="_blank"> Popular Science</a> |    
+             <a href="https://www.cooperativa.cl/noticias/sociedad/ciencia/cientificos-chilenos-demostraron-como-nuestras-canciones-y-personajes-favoritos-dejan-de-serlo/2018-12-11/123529.html" target="_blank"> Cooperativa</a> |  
+             <a href="https://www.elespectador.com/noticias/ciencia/matematicos-midieron-el-declive-de-la-memoria-colectiva-articulo-828519" target="_blank"> El Espectador</a> |  
+             <a href="https://www.nkj.ru/news/35104/" target="_blank"> NKJ</a> |
+             <a href="https://www.vozpopuli.com/altavoz/next/tarda-olvidar-Holocausto_0_1327968057.html" target="_blank"> Vozpopuli</a> 
+             <br>    
+          <div class="scite-badge"
+               data-doi="10.1038/s41562-018-0474-5"
+               data-layout="horizontal"
+               data-show-zero="true"
+               data-small="false"
+               data-show-labels="true">
+          </div>
+          <script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
+          </script>
   
    
       </li>
