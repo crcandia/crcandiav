@@ -37,6 +37,11 @@ Recent Manuscripts
 <ul>
   
   <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.16.010137" target="_blank"> Social networks and academic performance in physics: Undergraduate cooperation enhances ill-structured problem elaboration and inhibits well-structured problem solving</a>. <br> Javier Pulgar, <strong>Cristian Candia</strong>, and Paul Leonardi. <br> <strong> Published in Physical Review Physics Education Research </strong> 2020.
+    
+    <script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
+</script>
+<div class="scite-badge" data-doi="10.1103/PhysRevPhysEducRes.16.010137"/>
+    
   </li>
   <br>
 
