@@ -7,6 +7,19 @@ redirect_from:
   - /about/
   - /about.html
 ---
+
+<head> <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-89765509-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-89765509-2');
+</script>
+
+ </head>
+ 
 I am an Assistant Professor and Director of the Master Degree in Data Science at the Data Science Institute (<a href="https://ingenieria.udd.cl/data-science/" target="_blank">IDS</a>), School of Engineering, Universidad del Desarrollo, Chile. Besides, I am an external faculty at the Northwestern Institute on Complex Systems (<a href="https://www.nico.northwestern.edu/" target="_blank">NICO</a>), Northwestern University.
 
 Previously, I hold a Postdoctoral position at the <a href="http://www.kellogg.northwestern.edu/" target="_blank"> Kellogg School of Management</a> at Northwestern University. I conducted my Ph.D. research at the <a href="https://www.media.mit.edu/" target="_blank">MIT Media Lab</a> (Massachusetts Institute of Technology), at the <a href="https://www.barabasilab.com/" target="_blank">Center for Complex Networks Research</a> (Northeastern and Harvard University), and at the Center for Social Complexity, <a href="https://complejidadsocial.udd.cl/" target="_blank"> (CICS)</a> (Universidad del Desarrollo). I also hold a master of science in Physics, a Bachelor of Science in Physics, and a Physics Engineering professional title from Universidad de Concepción, Chile.
