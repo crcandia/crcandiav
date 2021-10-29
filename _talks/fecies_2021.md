@@ -2,7 +2,7 @@
 title: "APPLICANT'S INCONSISTENT PREFERENCES FOR DEGREE PROGRAMS REDUCE THEIR FIRST-YEAR RETENTION IN HIGHER EDUCATION"
 collection: talks
 type: "Conference Talk"
-permalink: /talks/2021fallingwalls
+permalink: /talks/fecies21
 venue: "XVIII FORO INTERNACIONAL SOBRE EVALUACIÓN DE LA CALIDAD DE LA INVESTIGACIÓN Y LA EDUCACIÓN SUPERIOR (FECIES)"
 date: 2021-09-28
 location: "Universidad de Granada, España"
