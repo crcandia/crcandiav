@@ -9,4 +9,4 @@ location: "Las Condes, Chile"
 ---
 
 
-<iframe height="400" src="https://www.expoimpacto.udd.cl/investigacion_desarrollo_transferencia_impacto/" frameborder="0" width="100%"  allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe height="500" src="https://www.expoimpacto.udd.cl/investigacion_desarrollo_transferencia_impacto/" frameborder="0" width="100%"  allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
