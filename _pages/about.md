@@ -20,7 +20,7 @@ redirect_from:
 
  </head>
  
-I am an Assistant Professor and Director of the Master Degree in Data Science at the Data Science Institute (<a href="https://ingenieria.udd.cl/data-science/" target="_blank">IDS</a>), School of Engineering, Universidad del Desarrollo, Chile. Besides, I am an external faculty at the Northwestern Institute on Complex Systems (<a href="https://www.nico.northwestern.edu/" target="_blank">NICO</a>), Northwestern University.
+I am an Assistant Professor and Director of the Master Degree in Data Science at the Data Science Institute (<a href="https://ingenieria.udd.cl/data-science/" target="_blank">IDS</a>), School of Engineering, Universidad del Desarrollo, Chile. Besides, I am an external faculty at the Northwestern Institute on Complex Systems (<a href="https://www.nico.northwestern.edu/" target="_blank">NICO</a>), Northwestern University. Creator of <a href="lixandria.cl/about" target="_blank">lixandria</a>. 
 
 Previously, I hold a Postdoctoral position at the <a href="http://www.kellogg.northwestern.edu/" target="_blank"> Kellogg School of Management</a> at Northwestern University. I conducted my Ph.D. research at the <a href="https://www.media.mit.edu/" target="_blank">MIT Media Lab</a> (Massachusetts Institute of Technology), at the <a href="https://www.barabasilab.com/" target="_blank">Center for Complex Networks Research</a> (Northeastern and Harvard University), and at the Center for Social Complexity, <a href="https://complejidadsocial.udd.cl/" target="_blank"> (CICS)</a> (Universidad del Desarrollo). I also hold a master of science in Physics, a Bachelor of Science in Physics, and a Physics Engineering professional title from Universidad de Concepción, Chile.
 
@@ -41,6 +41,18 @@ Calendar
 <iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;ctz=America%2FSantiago&amp;src=Y3JjYW5kaWF2QGdtYWlsLmNvbQ&amp;color=%237986CB&amp;mode=WEEK&amp;showTabs=1&amp;showCalendars=1" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
   <br>
 
+Recent Projects
+===================
+
+<ul>
+    <li><a Creador href="lixandria.cl" target="_blank"> lixandria una plataforma para descrubir tu carrera</a>. <br> 
+    
+    <ul> <li> Resources & Media: <a href="https://txsplus.com/2021/12/lixandria-una-plataforma-para-reducir-la-desercion-universitaria/" target="_blank"> TXS Plus</a>
+   <a href="https://raw.githubusercontent.com/crcandia/crcandiav/master/files/Lixandria.%20jpeg.jpeg" target="_blank"> El Mercurio</a>
+      
+      </li>|
+    </ul>
+</ul> 
 
 
 Recent Manuscripts
@@ -48,7 +60,31 @@ Recent Manuscripts
 
 
 <ul>
-   
+    <li><a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Famp0000863" target="_blank"> Quantifying the selective forgetting and integration of ideas in science and technology</a>. <br> <strong>Cristian Candia</strong> and Brian Uzzi. <br> <strong> Published in American Psychologist</strong> 2021.
+    
+    <ul> <li> Resources & Media: <a href="https://pousta.com/estamos-olvidando-mas/" target="_blank"> Pousta</a>
+   </li>
+      
+   <li> Citations: &nbsp;
+<div class="scite-badge"
+     data-doi="10.1037/amp0000863"
+     data-layout="horizontal"
+     data-show-zero="true"
+     data-small="false"
+     data-show-labels="true">
+</div>
+<script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
+</script>
+   </li>
+   </ul> 
+    
+    
+    
+    
+  </li>
+  <br>
+  
+  
   <li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260806" target="_blank"> Scaling behavior of public procurement activity</a>. <br> António Curado, Bruno Damásio,Sara Encarnação, <strong>Cristian Candia</strong>, and Flávio L. Pinheiro. <br> <strong> Published in Plos One </strong> 2021.
     
     <ul> 
