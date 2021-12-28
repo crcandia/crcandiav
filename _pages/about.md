@@ -52,12 +52,11 @@ Recent Projects
       
       </li>
  </ul>
-
+</ul>
 
 
 Recent Manuscripts
 ===================
-
 
 <ul>
     <li><a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Famp0000863" target="_blank"> Quantifying the selective forgetting and integration of ideas in science and technology</a>. <br> <strong>Cristian Candia</strong> and Brian Uzzi. <br> <strong> Published in American Psychologist</strong> 2021.
