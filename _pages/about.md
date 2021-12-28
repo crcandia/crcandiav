@@ -47,10 +47,7 @@ Recent Projects
 <ul>
     <li><a Creador href="https://lixandria.cl" target="_blank"> lixandria</a>: una plataforma para descrubir tu carrera. <br> 
     
- <ul><li> Resources & Media: <a href="https://txsplus.com/2021/12/lixandria-una-plataforma-para-reducir-la-desercion-universitaria/" target="_blank"> TXS Plus</a> |
-   <a href="https://raw.githubusercontent.com/crcandia/crcandiav/master/files/Lixandria.%20jpeg.jpeg" target="_blank"> El Mercurio</a>
-      
-      </li>
+ <ul><li> Resources & Media: <a href="https://txsplus.com/2021/12/lixandria-una-plataforma-para-reducir-la-desercion-universitaria/" target="_blank"> TXS Plus</a> | <a href="https://raw.githubusercontent.com/crcandia/crcandiav/master/files/Lixandria.%20jpeg.jpeg" target="_blank"> El Mercurio</a> </li>
  </ul>
 </ul>
 
