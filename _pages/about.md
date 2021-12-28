@@ -52,7 +52,7 @@ Recent Projects
       
       </li>
  </ul>
- </ul>
+
 
 
 Recent Manuscripts
