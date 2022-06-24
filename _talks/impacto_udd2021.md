@@ -1,7 +1,7 @@
 ---
 title: "Plataforma para la toma de desiciones en educación superior"
 collection: talks
-type: "Presentation"
+type: "Expo Impacto"
 permalink: /talks/2021ImpactoUdd
 venue: "Universidad del Desarrollo"
 date: 2021-11-15
