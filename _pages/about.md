@@ -135,7 +135,9 @@ Recent Manuscripts
   
   <li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260806" target="_blank"> Scaling behavior of public procurement activity</a>. <br> António Curado, Bruno Damásio,Sara Encarnação, <strong>Cristian Candia</strong>, and Flávio L. Pinheiro. <br> <strong> Published in Plos One </strong> 2021.
     
-    <ul> 
+    <ul>  <li> Resources & Media: <a href="https://www.publico.pt/2022/02/15/local/noticia/municipios-maiores-gastam-menos-capita-contratos-publicos-1994032" target="_blank"> Publico (Pt)</a>
+   </li>
+      
    <li> Citations: &nbsp;
 <div class="scite-badge"
      data-doi="10.1371/journal.pone.0260806"
