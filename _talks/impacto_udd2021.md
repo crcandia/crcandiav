@@ -8,5 +8,4 @@ date: 2021-11-15
 location: "Las Condes, Chile"
 ---
 
-
-<iframe height="500" src="https://www.expoimpacto.udd.cl/investigacion_desarrollo_transferencia_impacto/" frameborder="0" width="100%"  allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="500" height="300" src="https://www.youtube.com/embed/OxA4e6_89ck?t=2253" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
