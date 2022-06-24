@@ -58,6 +58,56 @@ Recent Manuscripts
 ===================
 
 <ul>
+  
+    <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.18.010146" target="_blank"> Long-term collaboration with strong friendship ties improves academic performance in remote and hybrid teaching modalities in high school physics</a>. <br> Javier Pulgar, Diego Ramírez, Abigail Umanzor, <strong>Cristian Candia</strong>, and Iván Sánchez. <br> <strong> Published in Physical Review Physics Education Research</strong> 2022.
+    
+    <ul> 
+      
+   <li> Citations: &nbsp;
+<div class="scite-badge"
+     data-doi="10.1103/PhysRevPhysEducRes.18.010146"
+     data-layout="horizontal"
+     data-show-zero="true"
+     data-small="false"
+     data-show-labels="true">
+</div>
+<script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
+</script>
+   </li>
+   </ul> 
+    
+    
+    
+    
+  </li>
+  <br>
+  
+  
+  
+  <li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0267443" target="_blank"> Citizens at the forefront of the constitutional debate: Voluntary citizen participation determinants and emergent content in Chile</a>. <br> María Paz Raveau,Juan Pablo Couyoumdjian,Claudio Fuentes-Bravo,Carlos Rodriguez-Sickert,<strong>Cristian Candia</strong>. <br> <strong> Published in Plos One</strong> 2022.
+    
+    <ul> 
+      
+   <li> Citations: &nbsp;
+<div class="scite-badge"
+     data-doi="10.1371/journal.pone.0267443"
+     data-layout="horizontal"
+     data-show-zero="true"
+     data-small="false"
+     data-show-labels="true">
+</div>
+<script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
+</script>
+   </li>
+   </ul> 
+    
+    
+    
+    
+  </li>
+  <br>
+  
+  
     <li><a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Famp0000863" target="_blank"> Quantifying the selective forgetting and integration of ideas in science and technology</a>. <br> <strong>Cristian Candia</strong> and Brian Uzzi. <br> <strong> Published in American Psychologist</strong> 2021.
     
     <ul> <li> Resources & Media: <a href="https://pousta.com/estamos-olvidando-mas/" target="_blank"> Pousta</a>
