@@ -30,7 +30,7 @@ My background is physics (B.Sc., Eng., and M.Sc.) and Social Complexity Science 
 
 <!-- (Click <a href="http://www.udec.cl/exalumnos/node/4482" target="_blank"> acá</a> para una entrevista en español realizada por mi Alma Mater.) -->
 
-<iframe width="400" height="150" src="https://www.youtube.com/embed/kYHLZZhG5Wc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="400" height="200" src="https://www.youtube.com/embed/kYHLZZhG5Wc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
   <br>
 
@@ -38,7 +38,7 @@ My background is physics (B.Sc., Eng., and M.Sc.) and Social Complexity Science 
 Calendar
 ===================
 
-<iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;ctz=America%2FSantiago&amp;src=Y3JjYW5kaWF2QGdtYWlsLmNvbQ&amp;color=%237986CB&amp;mode=WEEK&amp;showTabs=1&amp;showCalendars=1" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+<iframe src="https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;ctz=America%2FSantiago&amp;src=Y3JjYW5kaWF2QGdtYWlsLmNvbQ&amp;color=%237986CB&amp;mode=WEEK&amp;showTabs=1&amp;showCalendars=1" style="border:solid 1px #777" width="400" height="300" frameborder="0" scrolling="no"></iframe>
   <br>
 
 Recent Projects
