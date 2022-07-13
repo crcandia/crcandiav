@@ -109,7 +109,7 @@ Recent Manuscripts
   <br>
   
   
-    <li><a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Famp0000863" target="_blank"> Quantifying the selective forgetting and integration of ideas in science and technology</a>. <br> <strong>Cristian Candia</strong> and Brian Uzzi. <br> <strong> Published in American Psychologist</strong> 2021.
+    <li><a href="https://www.kellogg.northwestern.edu/faculty/uzzi/htm/papers/AP_Candia_Uzzi_2022-13889-017.pdf" target="_blank"> Quantifying the selective forgetting and integration of ideas in science and technology</a>. <br> <strong>Cristian Candia</strong> and Brian Uzzi. <br> <strong> Published in American Psychologist</strong> 2021.
     
     <ul> <li> Resources & Media: <a href="https://pousta.com/estamos-olvidando-mas/" target="_blank"> Pousta</a>
    </li>
@@ -201,7 +201,7 @@ Recent Manuscripts
   
   
   
-<li> <a href="https://www.nature.com/articles/s41562-018-0474-5" target="_blank">  The universal decay of collective memory and attention</a>. <br> <strong> Cristian Candia</strong>, C. Jara-Figueroa, Carlos Rodriguez-Sickert, Albert-László Barabási, and César Hidalgo. <br> Published in <strong> Nature Human Behaviour</strong> 2019.  
+<li> <a href="https://par.nsf.gov/servlets/purl/10124838" target="_blank">  The universal decay of collective memory and attention</a>. <br> <strong> Cristian Candia</strong>, C. Jara-Figueroa, Carlos Rodriguez-Sickert, Albert-László Barabási, and César Hidalgo. <br> Published in <strong> Nature Human Behaviour</strong> 2019.  
 
  <ul> <li> Resources & Media: <a href="https://go.nature.com/2Eoi0Rg" target="_blank"> Video</a> |
             <a href="https://www.nature.com/articles/d41586-018-07719-w" target="_blank"> Nature editorial</a> |
