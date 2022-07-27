@@ -1,12 +1,12 @@
 ---
-title: "Plataforma para la toma de desiciones en educación superior"
+title: "Quantifying Success in Ballet"
 collection: talks
 type: "Presentation"
-permalink: /talks/2021GobUDD
-venue: "Government School, Universidad del Desarrollo"
-date: 2021-06-07
-location: "Las Condes, Chile"
+permalink: /talks/2022_Netsci_Ballet
+venue: "NetSci 2022 Conference"
+date: 2022-26-07
+location: "Shanghai, China"
 ---
 
 
-<iframe width="500" height="300" src="https://www.youtube.com/embed/2Vutz4xntRY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="500" height="300" src="https://www.youtube.com/embed/LRAXesnTJ9Y" title="Quantifying Success in Ballet - NetSci Conference 2022" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
