@@ -4,7 +4,7 @@ collection: talks
 type: "Presentation"
 permalink: /talks/2022_Netsci_Ballet
 venue: "NetSci 2022 Conference"
-date: 2022-26-07
+date: 2022-07-026
 location: "Shanghai, China"
 ---
 
