@@ -5,6 +5,10 @@ admin_path:
 webhook_url: 
 sections:
 - type: document
+  path: _config.yml
+  label: Configuracion
+  match: "**/*"
+- type: document
   path: _pages/about.md
   label: Front Page
 - type: jekyll-pages
