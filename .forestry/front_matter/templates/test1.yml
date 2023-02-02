@@ -1,0 +1,25 @@
+---
+label: test1
+hide_body: false
+fields:
+- type: textarea
+  name: title
+  label: title
+- type: text
+  name: collection
+  label: collection
+- type: text
+  name: type
+  label: type
+- type: text
+  name: permalink
+  label: permalink
+- type: textarea
+  name: venue
+  label: venue
+- type: datetime
+  name: date
+  label: date
+- type: text
+  name: location
+  label: location
