@@ -1,7 +1,7 @@
 ---
 main:
 - title: Calendar
-  url: ''
+  url: "/calendar/"
 - title: Talks
   url: "/talks/"
 - title: Portfolio
