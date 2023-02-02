@@ -5,10 +5,8 @@ admin_path:
 webhook_url: 
 sections:
 - type: document
-  path: "."
+  path: _pages/about.md
   label: Home Edits
-  match: "**/*"
-  read_only: false
 - type: jekyll-pages
   label: Pages
   create: all
