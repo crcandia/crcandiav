@@ -53,7 +53,11 @@ With a passion for using data to drive solutions, I lead a FONDECYT project on C
     <li><a href="https://www.sciencedirect.com/science/article/pii/S2405844022032042" target="_blank"> Reciprocity heightens academic performance in elementary school students</a>. <br> <strong>Cristian Candia &#9993</strong>, Melanie Oyarzún, Victor Landaeta, T. Yaikin, Cecilia Monge, César Hidalgo, Carlos Rodriguez-Sickert. <br> <strong> Published in Heliyon-Cell</strong> 2022.
     
     <ul> 
+<li> Resources & Media: <a href="https://www.duna.cl/noticias/2023/01/27/tiene-relacion-los-amigos-de-tus-hijos-con-las-notas-que-se-sacan/" target="_blank"> Radio Duna</a>
 
+</li>
+      
+      
 <li> Citations:  
 <div class="scite-badge"
 data-doi="10.1016/j.heliyon.2022.e11916"
