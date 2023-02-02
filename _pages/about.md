@@ -50,7 +50,28 @@ With a passion for using data to drive solutions, I lead a FONDECYT project on C
 # Recent Manuscripts
 
 <ul>
+    <li><a href="https://www.sciencedirect.com/science/article/pii/S2405844022032042" target="_blank"> Reciprocity heightens academic performance in elementary school students</a>. <br> <strong>Cristian Candia &#9993</strong>, Melanie Oyarzún, Victor Landaeta, T. Yaikin, Cecilia Monge, César Hidalgo, Carlos Rodriguez-Sickert. <br> <strong> Published in Heliyon-Cell</strong> 2022.
+    
+    <ul> 
 
+<li> Citations:  
+<div class="scite-badge"
+data-doi="10.1016/j.heliyon.2022.e11916"
+data-layout="horizontal"
+data-show-zero="true"
+data-small="false"
+data-show-labels="true">
+</div>
+<script async type="application/javascript" src="https://cdn.scite.ai/badge/scite-badge-latest.min.js">
+</script>
+</li>
+</ul>
+
+</li>
+<br>
+  
+  
+  
     <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.18.010146" target="_blank"> Long-term collaboration with strong friendship ties improves academic performance in remote and hybrid teaching modalities in high school physics</a>. <br> Javier Pulgar, Diego Ramírez, Abigail Umanzor, <strong>Cristian Candia</strong>, and Iván Sánchez. <br> <strong> Published in Physical Review Physics Education Research</strong> 2022.
     
     <ul> 
