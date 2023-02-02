@@ -2,6 +2,7 @@
 title: Calendar
 collection: ''
 type: ''
+permalink: "/calendar/"
 venue: ''
 date: 
 location: ''
