@@ -19,9 +19,6 @@ gtag('config', 'UA-89765509-2');
 </script>
 
 </head>
-<a href="https://lixandria.cl" target="_blank"> lixandria</a>
-
-
 I am the Creator of <a href="https://lixandria.cl/about" target="_blank">lixandria</a> and <a href="https://discolab.azurewebsites.net/#/about" target="_blank">discolab</a>, and an Assistant Professor and Director of the Master's program at the esteemed Data Science Institute (<a href="https://ingenieria.udd.cl/data-science/" target="_blank">IDS</a>), of the School of Engineering at Universidad del Desarrollo, Chile. Additionally, I am proud to be an external faculty member at the Northwestern Institute on Complex Systems (<a href="https://www.nico.northwestern.edu/" target="_blank">NICO</a>) of Northwestern University.
 
 I have a diverse academic background. I held a postdoctoral position in Computational Social Science at the <a href="http://www.kellogg.northwestern.edu/" target="_blank"> Kellogg School of Management</a>, Northwestern University. My Ph.D. research on social complexity was carried out at the Center for Social Complexity <a href="https://complejidadsocial.udd.cl/" target="_blank"> (CICS)</a> at Universidad del Desarrollo, at the <a href="https://www.media.mit.edu/" target="_blank">MIT Media Lab</a>, and at the <a href="https://www.barabasilab.com/" target="_blank">Center for Complex Networks Research</a> at Northeastern and Harvard University. I earned my Master of Science in Physics, Bachelor of Science in Physics, and Physics Engineering professional title from Universidad de Concepción, Chile.
