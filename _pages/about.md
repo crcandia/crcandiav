@@ -25,7 +25,7 @@ I have a diverse academic background. I held a postdoctoral position in Computat
 
 My expertise lies at the intersection of big data analysis and human behavior theories as they relate to socio-economic systems. Currently, I am focused on computational social science and network science, with a particular interest in areas such as collective intelligence, hate speech dynamics, business and learning analytics, cooperative learning, higher education decision-making, collective memory, and experimental game theory.
 
-With a passion for using data to drive solutions, I lead a FONDECYT project on Collective Memory and a <a href="https://crcandia.github.io/crcandiav/portfolio/portfolio-3/" target="_blank"> FONDEF project </a> on data-driven decision-making for higher education, both funded by the Ministry of Science and Technology and sponsored by the Ministry of Education in Chile. My background in physics, social complexity science, and data analysis uniquely positions me to drive impactful research and innovation.
+With a passion for using data to drive solutions, I lead a FONDECYT project on Collective Memory and a <a href="https://crcandia.com/crcandiav/portfolio/portfolio-3/" target="_blank"> FONDEF project </a> on data-driven decision-making for higher education, both funded by the Ministry of Science and Technology and sponsored by the Ministry of Education in Chile. My background in physics, social complexity science, and data analysis uniquely positions me to drive impactful research and innovation.
 
 <!-- (Click <a href="http://www.udec.cl/exalumnos/node/4482" target="_blank"> acá</a> para una entrevista en español realizada por mi Alma Mater.) -->
 
