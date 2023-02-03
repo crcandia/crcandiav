@@ -18,14 +18,21 @@ gtag('js', new Date());
 gtag('config', 'UA-89765509-2');
 </script>
 
+.text-justify {
+  text-align: justify;
+}
+  
 </head>
-I am the Creator of <a href="https://lixandria.cl/about" target="_blank">lixandria</a> and <a href="https://discolab.azurewebsites.net/#/about" target="_blank">discolab</a>, and an Assistant Professor and Director of the Master's program at the esteemed Data Science Institute (<a href="https://ingenieria.udd.cl/data-science/" target="_blank">IDS</a>), of the School of Engineering at Universidad del Desarrollo, Chile. Additionally, I am proud to be an external faculty member at the Northwestern Institute on Complex Systems (<a href="https://www.nico.northwestern.edu/" target="_blank">NICO</a>) of Northwestern University.
+<p class="text-justify">
+  I am the Creator of <a href="https://lixandria.cl/about" target="_blank">lixandria</a> and <a href="https://discolab.azurewebsites.net/#/about" target="_blank">discolab</a>, and an Assistant Professor and Director of the Master's program at the esteemed Data Science Institute (<a href="https://ingenieria.udd.cl/data-science/" target="_blank">IDS</a>), of the School of Engineering at Universidad del Desarrollo, Chile. Additionally, I am proud to be an external faculty member at the Northwestern Institute on Complex Systems (<a href="https://www.nico.northwestern.edu/" target="_blank">NICO</a>) of Northwestern University.
 
 I have a diverse academic background. I held a postdoctoral position in Computational Social Science at the <a href="http://www.kellogg.northwestern.edu/" target="_blank"> Kellogg School of Management</a>, Northwestern University. My Ph.D. research on social complexity was carried out at the Center for Social Complexity <a href="https://complejidadsocial.udd.cl/" target="_blank"> (CICS)</a> at Universidad del Desarrollo, at the <a href="https://www.media.mit.edu/" target="_blank">MIT Media Lab</a>, and at the <a href="https://www.barabasilab.com/" target="_blank">Center for Complex Networks Research</a> at Northeastern and Harvard University. I earned my Master of Science in Physics, Bachelor of Science in Physics, and Physics Engineering professional title from Universidad de Concepción, Chile.
 
 My expertise lies at the intersection of big data analysis and human behavior theories as they relate to socio-economic systems. Currently, I am focused on computational social science and network science, with a particular interest in areas such as collective intelligence, hate speech dynamics, business and learning analytics, cooperative learning, higher education decision-making, collective memory, and experimental game theory.
 
 With a passion for using data to drive solutions, I lead a FONDECYT project on Collective Memory and a <a href="https://crcandia.com/crcandiav/portfolio/portfolio-3/" target="_blank"> FONDEF project </a> on data-driven decision-making for higher education, both funded by the Ministry of Science and Technology and sponsored by the Ministry of Education in Chile. My background in physics, social complexity science, and data analysis uniquely positions me to drive impactful research and innovation.
+</p>
+
 
 <!-- (Click <a href="http://www.udec.cl/exalumnos/node/4482" target="_blank"> acá</a> para una entrevista en español realizada por mi Alma Mater.) -->
 
