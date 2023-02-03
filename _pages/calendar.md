@@ -12,7 +12,7 @@ permalink: "/Calendar.html"
   position: relative;
   width: 100%;
   overflow: hidden;
-  padding-top: 56.25%; /* 16:9 Aspect Ratio */
+  padding-top: 75%; /* 16:9 Aspect Ratio */
 }
 
 .responsive-iframe {
