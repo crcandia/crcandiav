@@ -33,11 +33,6 @@ With a passion for using data to drive solutions, I lead a FONDECYT project on C
 
 <br>
 
-# Calendar
-
-<iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=2&bgcolor=%23ffffff&ctz=America%2FSantiago&src=Y3JjYW5kaWF2QGdtYWlsLmNvbQ&color=%237986CB&mode=WEEK&showTabs=1&showCalendars=1" style="border:solid 1px #777" width="600" height="400" frameborder="0" scrolling="no"></iframe>
-<br>
-
 # Recent Projects
 
 <li><a href="https://lixandria.cl" target="_blank"> lixandria</a>: una plataforma para descrubir tu carrera. <br>  
@@ -50,14 +45,14 @@ With a passion for using data to drive solutions, I lead a FONDECYT project on C
 # Recent Manuscripts
 
 <ul>
-    <li><a href="https://www.sciencedirect.com/science/article/pii/S2405844022032042" target="_blank"> Reciprocity heightens academic performance in elementary school students</a>. <br> <strong>Cristian Candia &#9993</strong>, Melanie Oyarzún, Victor Landaeta, T. Yaikin, Cecilia Monge, César Hidalgo, Carlos Rodriguez-Sickert. <br> <strong> Published in Heliyon-Cell</strong> 2022.
-    
+<li><a href="https://www.sciencedirect.com/science/article/pii/S2405844022032042" target="_blank"> Reciprocity heightens academic performance in elementary school students</a>. <br> <strong>Cristian Candia &#9993</strong>, Melanie Oyarzún, Victor Landaeta, T. Yaikin, Cecilia Monge, César Hidalgo, Carlos Rodriguez-Sickert. <br> <strong> Published in Heliyon-Cell</strong> 2022.
+
     <ul> 
+
 <li> Resources & Media: <a href="https://www.duna.cl/noticias/2023/01/27/tiene-relacion-los-amigos-de-tus-hijos-con-las-notas-que-se-sacan/" target="_blank"> Radio Duna</a>
 
 </li>
-      
-      
+
 <li> Citations:  
 <div class="scite-badge"
 data-doi="10.1016/j.heliyon.2022.e11916"
@@ -73,9 +68,7 @@ data-show-labels="true">
 
 </li>
 <br>
-  
-  
-  
+
     <li><a href="https://journals.aps.org/prper/abstract/10.1103/PhysRevPhysEducRes.18.010146" target="_blank"> Long-term collaboration with strong friendship ties improves academic performance in remote and hybrid teaching modalities in high school physics</a>. <br> Javier Pulgar, Diego Ramírez, Abigail Umanzor, <strong>Cristian Candia</strong>, and Iván Sánchez. <br> <strong> Published in Physical Review Physics Education Research</strong> 2022.
     
     <ul> 
