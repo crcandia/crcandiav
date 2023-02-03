@@ -10,7 +10,7 @@ permalink: "/Calendar.html"
 <style>
 .container {
   position: relative;
-  width: 100%;
+  width: 95%;
   overflow: hidden;
   padding-top: 75%; /* 16:9 Aspect Ratio */
 }
