@@ -5,6 +5,10 @@ admin_path:
 webhook_url: 
 sections:
 - type: document
+  path: _pages/calendar.md
+  label: Calendario
+  match: "**/*"
+- type: document
   path: _data/navigation.yml
   label: Navegacion
 - type: document
