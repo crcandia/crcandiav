@@ -1,5 +1,5 @@
 ---
-title: My Availability
+title: Check my availability
 excerpt: My availability
 sitemap: false
 permalink: "/Calendar.html"
