@@ -53,19 +53,16 @@ gtag('config', 'UA-89765509-2');
 
   
 </head>
-<p class="text-justify">
-  I am the Creator of <a href="https://lixandria.cl/about" target="_blank">lixandria</a> and <a href="https://discolab.azurewebsites.net/#/about" target="_blank">discolab</a>, and Researcher at the Data Science Institute (<a href="https://ingenieria.udd.cl/data-science/" target="_blank">IDS</a>), of the School of Engineering at Universidad del Desarrollo, Chile. Additionally, I am an external faculty member at the Northwestern Institute on Complex Systems (<a href="https://www.nico.northwestern.edu/" target="_blank">NICO</a>) of Northwestern University.
-</p>
-<p class="text-justify">
-I have a diverse academic background. I held a postdoctoral position in Computational Social Science at the <a href="http://www.kellogg.northwestern.edu/" target="_blank"> Kellogg School of Management</a>, Northwestern University. My Ph.D. research on social complexity was carried out at the Center for Social Complexity <a href="https://complejidadsocial.udd.cl/" target="_blank"> (CICS)</a> at Universidad del Desarrollo, at the <a href="https://www.media.mit.edu/" target="_blank">MIT Media Lab</a>, and at the <a href="https://www.barabasilab.com/" target="_blank">Center for Complex Networks Research</a> at Northeastern and Harvard University. I earned my Master of Science in Physics, Bachelor of Science in Physics, and Physics Engineering professional title from Universidad de Concepción, Chile.
-</p>
-<p class="text-justify">
-My expertise lies at the intersection of big data analysis and human behavior theories as they relate to socio-economic systems. Currently, I am focused on computational social science and network science, with a particular interest in areas such as collective intelligence, hate speech dynamics, business and learning analytics, cooperative learning, higher education decision-making, collective memory, and experimental game theory.
-</p>
-<p class="text-justify">
-With a passion for using data to drive solutions, I lead a FONDECYT project on Collective Memory and a <a href="https://crcandia.com/crcandiav/portfolio/portfolio-3/" target="_blank"> FONDEF project </a> on data-driven decision-making for higher education, both funded by the Ministry of Science and Technology and sponsored by the Ministry of Education in Chile. My background in physics, social complexity science, and data analysis uniquely positions me to drive impactful research and innovation.
-</p>
+<div style="text-align: justify">
+ Dr. Cristian Candia leads the <a href="https://ingenieria.udd.cl/postgrado/magister-en-data-science/" target="_blank">Master's Program in Data Science</a> at Universidad del Desarrollo, Chile. His research is anchored in the Data Science Institute within the School of Engineering, and in the Center for Social Complexity in the School of Government. As the innovator behind <a href="https://lixandria.cl/" target="_blank">Lixandria</a>, a complex network-based tool for recommending degree programs, and <a href="https://discolab.cl" target="_blank">discolab</a>, a platform dedicated to exploring constitutional texts with AI, Dr. Candia stands at the forefront of technological advancements in computational social science. His academic influence extends to his position as an external faculty member at the <a href=" https://www.nico.northwestern.edu/people/external-faculty.html" target="_blank">Northwestern Institute on Complex Systems, Northwestern University</a>.
 
+Having a diverse academic background, Cristian held a postdoctoral position in Computational Social Science at the <a href="https://www.nico.northwestern.edu/people/alumni.html" target="_blank">Kellogg School of Management, Northwestern University</a>. His Ph.D. research on social complexity was conducted at the <a href="https://www.udd.cl/" target="_blank">Center for Social Complexity at Universidad del Desarrollo</a>, at the <a href="https://www.media.mit.edu/people/ccandiav/overview/" target="_blank">MIT Media Lab, Massachusetts Institute of Technology</a>, and at the <a href="https://www.northeastern.edu/" target="_blank">Center for Complex Networks Research at Northeastern University</a>. He earned his Master of Science in Physics, Bachelor of Science in Physics, and Physics Engineering professional title from <a href="https://fisica.udec.cl/es/" target="_blank">Universidad de Concepción</a>, Chile.
+
+Cristian's area of expertise lies at the intersection of big data analysis and human behavior theories as they relate to socioeconomic systems. Currently, he is focused on computational social science and network science, particularly in areas such as collective intelligence, hate speech dynamics, business and learning analytics, cooperative learning, higher education decision-making, collective memory, and experimental game theory.
+
+With a passion for using data to drive solutions, Cristian leads a FONDECYT project on Collective Memory and a FONDEF project on data-driven decision-making for higher education, both funded by the Ministry of Science and Technology and sponsored by the Ministry of Education in Chile. His background in physics, social complexity science, and data analysis uniquely positions him to drive impactful research and innovation.
+
+</div>
 
 <!-- (Click <a href="http://www.udec.cl/exalumnos/node/4482" target="_blank"> acá</a> para una entrevista en español realizada por mi Alma Mater.) -->
 
