@@ -1,0 +1,3 @@
+[build]
+  command = "python3 scripts/build_static.py"
+  publish = "public-v4"
