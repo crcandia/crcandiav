@@ -442,3 +442,5 @@ a:focus-visible,button:focus-visible{outline:2px solid #925818;outline-offset:4p
 .publication-feature:hover .publication-feature-arrow{color:#111}.publication-feature+.journal-trail{margin-top:5px}
 .forthcoming-publication{border-top:1px solid #c7c7c7}.forthcoming-publication h2{max-width:750px}
 @media(max-width:680px){.publication-feature{margin-top:6px;gap:15px;padding-top:18px}.publication-feature-name{font-size:28px}.publication-feature+.journal-trail{margin-top:0;padding-top:10px;border-top:1px solid #e6e6e6}}
+
+.publication-feature{grid-template-columns:minmax(0,1fr) auto;gap:12px}.publication-feature-detail strong{font:400 30px/1.13 var(--serif);letter-spacing:-.04em}.publication-feature-detail small{margin-top:3px}@media(max-width:680px){.publication-feature-detail strong{font-size:27px;white-space:normal}.publication-feature{padding:17px 0 14px}}
