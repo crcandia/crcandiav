@@ -434,3 +434,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #925818;outline-offset:4p
 .journal-trail a:hover,.journal-trail a:focus-visible{border-color:#111;color:#111}
 .journal-trail a span{color:#686868;font-size:10px}
 @media(max-width:680px){.journal-trail{grid-template-columns:1fr;gap:9px;margin-top:9px;padding-top:14px;border-top:0}.journal-trail ul{gap:9px 15px}.journal-trail li{font-size:11.5px}}
+/* Equal optical alignment for institution names that require two lines. */
+.home-page .credentials .credential-mark{min-height:42px}
+.home-page .credential-northwestern .credential-mark{font-size:19px;line-height:1.05;letter-spacing:-.045em}
+@media(max-width:680px){.home-page .credentials .credential-mark{min-height:36px;margin-bottom:8px}.home-page .credential-northwestern .credential-mark{font-size:16px;line-height:1.1;letter-spacing:-.035em}.home-page .credentials .credential>span:last-child{max-width:none}}
