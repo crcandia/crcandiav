@@ -21,13 +21,16 @@ for rel in ("assets/style.css","assets/menu.js","assets/analytics.js","assets/ic
 for rel in sorted(set(paths)):
     if not rel.endswith(".html"):continue
     path=ROOT/rel
-    text=path.read_text(encoding="utf-8")
+    original=path.read_bytes()
+    text=original.decode("utf-8")
     # Public HTML always requests the immutable revision via root-relative URL.
     for kind,ext,base in [("style","css","assets/style.css"),("menu","js","assets/menu.js"),("analytics","js","assets/analytics.js"),
                           ("icon","svg","assets/icon.svg"),("icon","png","assets/icon.png"),
                           ("favicon","ico","favicon.ico")]:
         text=re.sub(r'((?:href|src)=")(?:\.\./|/)*(?:assets/)?'+kind+r'(?:\.[0-9a-f]{12})?\.'+ext+r'(")',lambda m:m[1]+"/"+new[base]+m[2],text)
-    path.write_text(text,encoding="utf-8")
+    encoded=text.encode("utf-8")
+    if encoded!=original:
+        path.write_bytes(encoded)
 paths=sorted(set(paths))
 manifest.write_text("".join(hashlib.sha256((ROOT/p).read_bytes()).hexdigest()+"  "+p+"\n" for p in paths),encoding="utf-8")
 print(new)
