@@ -1,0 +1,15 @@
+[build]
+  command = "python3 scripts/build_static.py"
+  publish = "public-v4"
+
+# Do not rewrite approved HTML or conflate the legacy /about.html with /about/.
+[build.processing.html]
+  pretty_urls = false
+
+# Netlify's extensionless resolver gives a conflicting file precedence over index.html.
+# Preserve the old backlink as a server redirect while publishing canonical /about/.
+[[redirects]]
+  from = "/about.html"
+  to = "/about/"
+  status = 301
+  force = true
