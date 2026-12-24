@@ -373,3 +373,5 @@ a:focus-visible,button:focus-visible{outline:2px solid #925818;outline-offset:4p
  .authority-metrics strong{font-size:26px}
 }
 @media(min-width:681px) {.topbar .menu-toggle{display:none}}
+
+.authority-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.authority-metrics>div{gap:12px}@media(max-width:680px){.authority-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.authority-metrics strong{font-size:26px}.authority-metrics span{font-size:10.5px}.authority-metrics>div{gap:6px}}
