@@ -1,6 +1,8 @@
 (() => {
  const bar=document.querySelector('.topbar'), menu=bar?.querySelector('nav'), button=bar?.querySelector('.menu-toggle');
  if(!bar || !menu || !button) return;
+ // Progressive enhancement requires the matching, fingerprinted stylesheet.
+ if(getComputedStyle(document.documentElement).getPropertyValue('--mobile-ui-version').trim()!=='20261224-2') return;
  const mq=matchMedia('(max-width:680px)');
  function close(focus=false){button.setAttribute('aria-expanded','false');menu.classList.remove('is-open');if(focus)button.focus();}
  button.hidden=false;

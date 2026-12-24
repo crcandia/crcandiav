@@ -375,3 +375,53 @@ a:focus-visible,button:focus-visible{outline:2px solid #925818;outline-offset:4p
 @media(min-width:681px) {.topbar .menu-toggle{display:none}}
 
 .authority-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.authority-metrics>div{gap:12px}@media(max-width:680px){.authority-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.authority-metrics strong{font-size:26px}.authority-metrics span{font-size:10.5px}.authority-metrics>div{gap:6px}}
+
+/* Editorial mobile revision: uniquely versioned with the script. */
+:root{--mobile-ui-version:20261224-2}
+.menu-toggle[hidden]{display:none!important}
+.home-page .hero-fields{font-size:13px;line-height:1.6;max-width:45ch}
+.home-page .h-name{font-size:12.5px}
+.home-page .credentials{padding-bottom:33px}
+.authority-metrics{display:block;width:min(900px,90vw);margin:0 auto 80px;border-top:1px solid #cfcfcf;padding-top:22px}
+.authority-metrics .metrics-kicker{font:600 10px/1.5 var(--sans);text-transform:uppercase;letter-spacing:.15em;color:#636363;margin:0 0 20px}
+.authority-metrics .metrics-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin:0;padding:0}
+.authority-metrics .metric{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.authority-metrics .metric dt{font:500 12px/1.5 var(--sans);color:#353535;order:2}
+.authority-metrics .metric dd{margin:0;font:400 42px/1 var(--serif);letter-spacing:-.05em;order:1;color:#171717;white-space:normal}
+.authority-metrics .metric a{font-size:11px;color:#555;text-underline-offset:3px}
+.authority-metrics .metric small{display:block;font-size:10.5px;line-height:1.45;color:#646464;margin-top:3px}
+.authority-metrics .metric:first-child{border-left:0}
+@media(max-width:680px){
+ .sitehead{border-bottom:1px solid #e4e4e4}
+ .topbar.menu-ready{min-height:62px;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;padding-inline:22px}
+ .topbar.menu-ready .wordmark{font-size:17px}
+ .topbar.menu-ready .menu-toggle{gap:10px;font-size:12px;min-width:59px}
+ .topbar.menu-ready nav{padding-inline:22px}
+ .topbar.menu-ready nav a{padding-block:13px}
+ .home-page .hero{width:calc(100% - 44px)}
+ .home-page .hero-copy{padding-top:32px}
+ .home-page .hero-copy h1{font-size:clamp(30px,8.6vw,37px);max-width:18ch;line-height:1.12}
+ .home-page .hero-fields{font-size:12.5px;max-width:40ch;margin:0 0 13px}
+ .home-page .h-name{font-size:11.5px;line-height:1.55;}
+ .home-page .hero-links{font-size:12px}
+ .home-page .portrait{height:clamp(290px,88vw,370px)}
+ .home-page .credentials{width:calc(100% - 44px);row-gap:24px;column-gap:20px;padding-bottom:28px}
+ .home-page .credential b{font-size:16px;line-height:1.25}
+ .home-page .credential>span:last-child{font-size:11.5px;line-height:1.5}
+ .authority-metrics{width:calc(100% - 44px);margin-bottom:42px;padding-top:17px}
+ .authority-metrics .metrics-kicker{margin-bottom:16px;font-size:10px}
+ .authority-metrics .metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+ .authority-metrics .metric{border-bottom:1px solid #e6e6e6;padding:0 0 14px;gap:7px}
+ .authority-metrics .metric dd{font-size:36px}
+ .authority-metrics .metric dt{font-size:12px}
+}
+/* Funding details and mentorship are readable independently of the home metrics. */
+.funding-note{font-size:14px;color:#454545;line-height:1.75;margin-top:25px}
+.innovation-note{padding:26px 0 0;border-top:1px solid var(--line);margin-top:25px}
+.innovation-note h3{font-size:22px}
+.supervision-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;border-top:1px solid var(--line);padding:25px 0;margin:25px 0}
+.supervision-stats>div{display:flex;flex-direction:column;gap:10px}
+.supervision-stats dt{order:2;font-size:14px;line-height:1.4;color:#454545}
+.supervision-stats dd{order:1;margin:0;font:400 48px/1 var(--serif);letter-spacing:-.04em}
+.authority-metrics .metric dd{font-size:clamp(31px,3.15vw,42px)}
+@media(max-width:680px){.authority-metrics .metric dd{font-size:clamp(28px,8.2vw,35px)}.supervision-stats{gap:15px}.supervision-stats dt{font-size:12px}.supervision-stats dd{font-size:38px}}
