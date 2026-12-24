@@ -425,3 +425,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #925818;outline-offset:4p
 .supervision-stats dd{order:1;margin:0;font:400 48px/1 var(--serif);letter-spacing:-.04em}
 .authority-metrics .metric dd{font-size:clamp(31px,3.15vw,42px)}
 @media(max-width:680px){.authority-metrics .metric dd{font-size:clamp(28px,8.2vw,35px)}.supervision-stats{gap:15px}.supervision-stats dt{font-size:12px}.supervision-stats dd{font-size:38px}}
+/* Editorial publication authority: a compact journal roll, not a second metrics grid. */
+.journal-trail{display:grid;grid-template-columns:104px 1fr;align-items:baseline;gap:18px;margin-top:27px;border-top:1px solid #e6e6e6;padding-top:17px}
+.journal-trail .journal-label{font:600 10px/1.5 var(--sans);text-transform:uppercase;letter-spacing:.12em;color:#636363;margin:0}
+.journal-trail ul{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:0}
+.journal-trail li{margin:0;font:500 12px/1.6 var(--sans)}
+.journal-trail a{color:#292929;text-decoration:none;border-bottom:1px solid #bfbfbf;padding-bottom:2px}
+.journal-trail a:hover,.journal-trail a:focus-visible{border-color:#111;color:#111}
+.journal-trail a span{color:#686868;font-size:10px}
+@media(max-width:680px){.journal-trail{grid-template-columns:1fr;gap:9px;margin-top:9px;padding-top:14px;border-top:0}.journal-trail ul{gap:9px 15px}.journal-trail li{font-size:11.5px}}
