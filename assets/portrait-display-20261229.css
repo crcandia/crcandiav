@@ -1,0 +1,4 @@
+/* Display approved color portrait without the grayscale or fade treatment. */
+.home-page .portrait .portrait-frame{background:#e5e2dd;overflow:hidden;border-radius:6px}
+.home-page .portrait img{filter:none;-webkit-mask-image:none;mask-image:none;object-fit:cover;object-position:50% 42%}
+@media print{.home-page .portrait img{max-width:100%}}
