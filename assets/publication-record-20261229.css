@@ -1,0 +1,13 @@
+/* Integrated scholarly record on the research landing pages. */
+#publication-record{display:grid;grid-template-columns:minmax(0,.34fr) minmax(0,1fr);gap:clamp(1.4rem,4vw,3rem);align-items:center;padding-block:clamp(1.5rem,3.5vw,2.6rem);border-bottom:1px solid var(--line)}
+#publication-record .record-count{display:flex;flex-direction:column;align-items:flex-start;gap:.25rem}
+#publication-record .record-count .label{margin:0 0 .35rem}
+#publication-record .record-number{font:400 clamp(3.4rem,6vw,5.25rem)/.95 var(--serif);letter-spacing:-.05em;margin:0;color:var(--ink)}
+#publication-record .record-caption{font-weight:600;font-size:14px;color:var(--secondary);margin:.35rem 0 0}
+#publication-record .record-details h2{font:400 clamp(1.35rem,2.2vw,1.85rem)/1.2 var(--serif);letter-spacing:-.025em;margin:0 0 .65rem}
+#publication-record .record-details p{font-size:15px;line-height:1.65;color:var(--secondary);margin:0 0 .6rem}
+#publication-record .record-links{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;margin-top:.65rem;font-size:13px}
+#publication-record .record-links a{font-weight:600;text-decoration:none;color:var(--ink);border-bottom:1px solid #aaa}
+#publication-record .record-links a:hover{border-color:var(--ink)}
+#publication-record + .section{border-top:none}
+@media(max-width:680px){#publication-record{grid-template-columns:1fr;gap:1.1rem;padding-block:1.7rem}#publication-record .record-number{font-size:3.5rem}#publication-record .record-details p{font-size:14px}}
