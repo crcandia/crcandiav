@@ -232,4 +232,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://crcandia.com/es/investigacion/inteligencia-artificial-y-decisiones/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://crcandia.com/research/ai-and-decisions/" />
   </url>
+  <url>
+    <loc>https://crcandia.com/collaborators/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crcandia.com/collaborators/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://crcandia.com/es/colaboradores/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crcandia.com/collaborators/" />
+  </url>
+  <url>
+    <loc>https://crcandia.com/es/colaboradores/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crcandia.com/collaborators/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://crcandia.com/es/colaboradores/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crcandia.com/collaborators/" />
+  </url>
 </urlset>
